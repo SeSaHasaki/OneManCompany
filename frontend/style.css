@@ -275,6 +275,26 @@ h3.pixel-title { font-size: var(--text-label); }
   color: var(--text-dim);
 }
 
+.lang-select {
+  background: var(--bg-dark);
+  border: 2px solid var(--border);
+  color: var(--pixel-white);
+  font-size: var(--text-label);
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.lang-select:hover {
+  border-color: var(--pixel-cyan);
+}
+
+.lang-select option {
+  background: var(--bg-dark);
+  color: var(--pixel-white);
+}
+
 #office-canvas {
   flex: 1;
   width: 100%;
